@@ -10,4 +10,14 @@
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://sankler.com.br/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://sankler.com.br/en/"/>
   </url>
+  <url>
+    <loc>https://sankler.com.br/privacidade/</loc>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://sankler.com.br/privacidade/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://sankler.com.br/en/privacy/"/>
+  </url>
+  <url>
+    <loc>https://sankler.com.br/en/privacy/</loc>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://sankler.com.br/privacidade/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://sankler.com.br/en/privacy/"/>
+  </url>
 </urlset>

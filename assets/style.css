@@ -514,3 +514,12 @@ section { scroll-margin-top: 12px; }
   html { scroll-behavior: auto; }
   .btn, .go::after { transition: none; }
 }
+
+/* Política de privacidade: texto corrido no mesmo talão. */
+
+.doc { padding: clamp(24px, 3vw, 40px) var(--pad); max-width: 72ch; }
+.doc h1 { font-size: clamp(2rem, 3.6vw, 3.4rem); font-weight: 800; font-stretch: 118%; letter-spacing: -0.012em; line-height: 1.05; }
+.doc h2 { font-size: 1.35rem; font-weight: 800; font-stretch: 110%; letter-spacing: -0.005em; line-height: 1.2; }
+.doc p { color: var(--ink-soft); margin-top: 12px; }
+.doc h1 + .doc-date { margin-top: 14px; }
+.doc code { color: var(--ink); font-size: 0.95em; }

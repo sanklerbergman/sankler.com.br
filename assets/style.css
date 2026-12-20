@@ -229,10 +229,17 @@ section { scroll-margin-top: 12px; }
 .icon {
   display: inline-block; flex: none; width: 1em; height: 1em;
   background: currentColor;
-  -webkit-mask: var(--glyph) center / contain no-repeat;
-  mask: var(--glyph) center / contain no-repeat;
+  -webkit-mask-position: center;
+  -webkit-mask-size: contain;
+  -webkit-mask-repeat: no-repeat;
+  mask-position: center;
+  mask-size: contain;
+  mask-repeat: no-repeat;
 }
-.icon-down { --glyph: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Cpath d='M8 2.5v10M3.5 8.5 8 13l4.5-4.5' fill='none' stroke='%23000' stroke-width='1.7'/%3E%3C/svg%3E"); }
+.icon-down {
+  -webkit-mask-image: url("icons/seta-baixo.svg");
+  mask-image: url("icons/seta-baixo.svg");
+}
 
 .index {
   display: flex; flex-direction: column;
@@ -340,8 +347,8 @@ section { scroll-margin-top: 12px; }
 .go::after {
   content: ""; width: 0.95em; height: 0.95em; flex: none;
   background: var(--spot);
-  -webkit-mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Cpath d='M4.5 11.5l7-7M6 4.5h5.5V10' fill='none' stroke='%23000' stroke-width='1.7'/%3E%3C/svg%3E") center / contain no-repeat;
-  mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Cpath d='M4.5 11.5l7-7M6 4.5h5.5V10' fill='none' stroke='%23000' stroke-width='1.7'/%3E%3C/svg%3E") center / contain no-repeat;
+  -webkit-mask: url("icons/seta-externa.svg") center / contain no-repeat;
+  mask: url("icons/seta-externa.svg") center / contain no-repeat;
   transition: transform 0.2s var(--ease-out);
 }
 .go:hover::after { transform: translate(2px, -2px); }
